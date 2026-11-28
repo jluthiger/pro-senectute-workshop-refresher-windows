@@ -1,86 +1,135 @@
-= Übung Modul 6: Dokumente teilen und gemeinsam bearbeiten
+= Übung Modul 6: Dateitypen und Fotos vom Smartphone
 :lang: de
 :icons: font
 :experimental:
 
 == Szenario
 
-Sie planen mit Ihrer Tochter einen Familienausflug.
-In Modul 1 haben Sie bereits die Datei `Packliste-Familie.docx` erhalten.
-Jetzt möchten Sie diese Packliste mit Ihrer Tochter teilen, damit sie ebenfalls Dinge ergänzen kann – und das ganz ohne E-Mail-Anhang.
+Am Geburtstagsfest Ihres Enkels haben Sie mit dem Smartphone viele Fotos gemacht.
+Die schönsten Bilder möchten Sie auf dem Laptop sicher aufbewahren, übersichtlich ablegen und eines davon in kleiner Grösse per E-Mail verschicken.
+Zuerst lernen Sie, woran Windows erkennt, mit welchem Programm eine Datei geöffnet wird.
 
 == Vorbereitung
 
 Sie benötigen:
 
-* Die Datei `Packliste-Familie.docx` aus Modul 1 (im Ordner `Claras Ferien 2026` oder Downloads)
-* OneDrive (eingerichtet aus Modul 5)
-* Ein Microsoft-Konto
+* Ihr Smartphone mit einigen Fotos und das passende *USB-Kabel* – oder die *OneDrive-App* auf dem Smartphone
+* Die Ordner aus Modul 1 (`Claras Ferien 2026`) und Modul 3 (`Unterlagen-Treuhänder-2026`)
+
+[TIP]
+====
+*Kein Smartphone zur Hand?* Verwenden Sie die Fotos aus dem Ordner `Claras Ferien 2026` (Modul 1) und überspringen Sie Aufgabe 4.
+====
 
 == Aufgaben
 
-=== Aufgabe 1: Packliste in OneDrive speichern
+=== Aufgabe 1: Dateiendungen sichtbar machen
 
 . Öffnen Sie den Datei-Explorer mit kbd:[Win+E].
-. Navigieren Sie zur Datei `Packliste-Familie.docx`.
-. Kopieren Sie die Datei (Rechtsklick → *«Kopieren»*).
-. Navigieren Sie zu OneDrive → *Dokumente*.
-. Fügen Sie die Datei ein (Rechtsklick → *«Einfügen»*).
-. Warten Sie, bis das grüne Häkchen erscheint (Datei synchronisiert).
+. Klicken Sie oben auf *«Anzeigen»* → *«Einblenden»* → *«Dateinamenerweiterungen»*.
+. Öffnen Sie den Ordner `Claras Ferien 2026`: Die Dateien heissen jetzt z. B. `Strand_Wellen.jpg`.
+
+[WARNING]
+====
+Ändern Sie beim Umbenennen *nie die Endung* (z. B. `.jpg`) – sonst weiss Windows nicht mehr, mit welchem Programm die Datei geöffnet wird.
+====
+
+=== Aufgabe 2: Dateitypen erkennen
+
+Suchen Sie in Ihren Übungsordnern je ein Beispiel und notieren Sie, welches Programm sich beim Doppelklick öffnet:
+
+[cols="1,2,2", options="header"]
+|===
+| Endung | Beispieldatei | Öffnet sich mit …
+
+| `.jpg`
+| `Strand_Wellen.jpg`
+|
+
+| `.docx`
+| `Packliste-Familie.docx`
+|
+
+| `.pdf`
+| `Beleg-Strom.pdf`
+|
+
+| `.zip`
+| `Unterlagen-Steuern-2025.zip`
+|
+|===
+
+=== Aufgabe 3: Mit einem anderen Programm öffnen
+
+. Rechtsklick auf `Strand_Wellen.jpg` → *«Öffnen mit»* → *«Paint»*.
+. Das Foto öffnet sich jetzt in Paint statt in der Fotos-App. Schliessen Sie Paint, ohne zu speichern.
+. Öffnen Sie *Einstellungen* (kbd:[Win+I]) → *«Apps»* → *«Standard-Apps»*.
+. Suchen Sie oben nach `.jpg` und schauen Sie, welche App eingetragen ist. *Ändern Sie nichts.*
 
 [TIP]
 ====
-Falls die Datei bereits in OneDrive liegt (z. B. im Ordner Dokumente), können Sie diesen Schritt überspringen.
+«Öffnen mit» gilt nur für dieses eine Mal.
+Die Standard-App bestimmt, was beim Doppelklick *immer* passiert.
 ====
 
-=== Aufgabe 2: Dokument freigeben
+=== Aufgabe 4: Fotos vom Smartphone übertragen
 
-. Rechtsklick auf `Packliste-Familie.docx` im OneDrive-Ordner.
-. Wählen Sie *«Teilen»* (oder *«OneDrive-Freigabelink kopieren»*).
-. Es öffnet sich ein Fenster mit Freigabe-Einstellungen.
+Wählen Sie *eine* der beiden Varianten.
 
-=== Aufgabe 3: Freigabe-Einstellungen prüfen
+==== Variante A: Mit USB-Kabel und Fotos-App
 
-. Stellen Sie sicher, dass die Option *«Kann bearbeiten»* ausgewählt ist.
-. Klicken Sie auf *«Link kopieren»*.
+. Verbinden Sie das Smartphone mit dem USB-Kabel mit dem Laptop und *entsperren* Sie das Smartphone.
+** *Android:* Tippen Sie auf die Meldung «USB …» und wählen Sie *«Dateiübertragung»* bzw. *«Fotos übertragen»*.
+** *iPhone:* Tippen Sie auf *«Vertrauen»* und geben Sie Ihren Code ein.
+. Öffnen Sie am Laptop die *Fotos*-App (Startmenü → «Fotos»).
+. Klicken Sie oben rechts auf *«Importieren»* → wählen Sie Ihr Smartphone.
+. Wählen Sie 3–5 Fotos aus.
+. Ändern Sie den Zielordner: Erstellen Sie unter *Bilder* den Ordner `Smartphone` und darin `2026-11_Geburtstag`.
+. Klicken Sie auf *«Importieren»*.
+
+==== Variante B: Automatisch mit OneDrive
+
+. Öffnen Sie auf dem Smartphone die *OneDrive-App* und melden Sie sich mit Ihrem Microsoft-Konto an.
+. Tippen Sie auf Ihr Profilbild → *«Einstellungen»* → *«Kamera-Upload»* und schalten Sie ihn ein.
+. Warten Sie, bis die Fotos hochgeladen sind (WLAN verwenden!).
+. Öffnen Sie am Laptop den Datei-Explorer → *OneDrive* → *Bilder* → *Eigene Aufnahmen*.
+. Kopieren Sie 3–5 Fotos in einen neuen Ordner *Bilder* → `Smartphone` → `2026-11_Geburtstag`.
 
 [TIP]
 ====
-* *«Kann bearbeiten»* – Ihre Tochter kann Dinge hinzufügen und ändern.
-* *«Kann anzeigen»* – Ihre Tochter sieht das Dokument nur, kann aber nichts ändern.
+*iPhone-Fotos mit der Endung `.heic`:* Lässt sich ein Foto nicht öffnen, installieren Sie im Microsoft Store die kostenlose App *«HEIF-Bilderweiterungen»*. +
+Oder stellen Sie am iPhone ein: *Einstellungen* → *Fotos* → *«Auf Mac oder PC übertragen»* → *«Automatisch»*. Dann kommen die Fotos als `.jpg` auf den Laptop.
 ====
 
-=== Aufgabe 4: Link per E-Mail versenden (Übungsmodus)
+=== Aufgabe 5: Fotos sinnvoll umbenennen
 
-. Öffnen Sie Ihr E-Mail-Programm (z. B. Outlook oder Gmail im Browser).
-. Erstellen Sie eine neue E-Mail an sich selbst.
-. Fügen Sie den kopierten Link in den E-Mail-Text ein (kbd:[Ctrl+V]).
-. Schreiben Sie eine kurze Nachricht: _«Hier ist die Packliste für unseren Ausflug – bitte ergänze deine Wünsche!»_
-. Senden Sie die E-Mail.
+Smartphone-Fotos heissen z. B. `IMG_20261128_143512.jpg` – daraus wird niemand schlau.
 
-=== Aufgabe 5: Dokument in Word Online öffnen und bearbeiten
+. Öffnen Sie den Ordner `2026-11_Geburtstag`.
+. Benennen Sie ein Foto um (Rechtsklick → *«Umbenennen»*), z. B. `2026-11-28_Geburtstag_Torte.jpg`.
+. Achten Sie darauf, dass die Endung `.jpg` (oder `.heic`) erhalten bleibt.
 
-. Öffnen Sie Ihre E-Mail und klicken Sie auf den Link.
-. Das Dokument öffnet sich im Browser in *Word Online*.
-. Fügen Sie am Ende der Packliste einen neuen Punkt hinzu (z. B. `Sonnenschutz LSF 50`).
-. Word Online speichert automatisch – kein manuelles Speichern nötig.
+=== Aufgabe 6: Foto für E-Mail verkleinern
+
+Fotos vom Smartphone sind oft 3–5 MB gross – zu viel für eine E-Mail.
+
+. Doppelklick auf das umbenannte Foto – es öffnet sich in der *Fotos*-App.
+. Klicken Sie oben auf *«…»* (Weitere Optionen) → *«Bildgrösse ändern»*.
+. Wählen Sie eine kleinere Grösse (z. B. *«M»* oder 50 %) und klicken Sie auf *«Speichern»*.
+. Speichern Sie die Kopie im selben Ordner mit dem Zusatz `_klein`, z. B. `2026-11-28_Geburtstag_Torte_klein.jpg`.
+. Vergleichen Sie im Datei-Explorer die Grösse beider Dateien (Ansicht *«Details»*).
 
 [TIP]
 ====
-Wenn Word Online fragt, ob Sie sich anmelden möchten: Melden Sie sich mit Ihrem Microsoft-Konto an, damit Ihre Änderungen gespeichert werden.
+Das Original bleibt unverändert erhalten – Sie verkleinern immer nur eine *Kopie*.
 ====
-
-=== Aufgabe 6: Änderungen im Datei-Explorer prüfen
-
-. Wechseln Sie in den Datei-Explorer zu OneDrive → Dokumente.
-. Warten Sie einen Moment (Synchronisation).
-. Öffnen Sie `Packliste-Familie.docx` – Ihr neuer Eintrag sollte sichtbar sein.
 
 == Erfolgskontrolle
 
 Das haben Sie geschafft, wenn:
 
-* [ ] `Packliste-Familie.docx` in OneDrive gespeichert und synchronisiert ist
-* [ ] Ein Freigabelink erstellt und per E-Mail versendet wurde
-* [ ] Das Dokument in Word Online geöffnet und bearbeitet wurde
-* [ ] Die Änderung auch im Datei-Explorer sichtbar ist
+* [ ] Im Datei-Explorer die Dateiendungen (`.jpg`, `.pdf`, …) sichtbar sind
+* [ ] Sie wissen, welches Programm `.jpg`, `.docx`, `.pdf` und `.zip` öffnet
+* [ ] Im Ordner `Bilder\Smartphone\2026-11_Geburtstag` Ihre Fotos liegen
+* [ ] Mindestens ein Foto einen sprechenden Namen mit Datum hat
+* [ ] Eine verkleinerte Kopie (`…_klein.jpg`) existiert und deutlich kleiner ist als das Original

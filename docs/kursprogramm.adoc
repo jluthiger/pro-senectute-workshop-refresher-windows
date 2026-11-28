@@ -25,8 +25,9 @@ Nach dem Kurs können die Teilnehmenden:
 * Die Zwischenablage verwenden und Screenshots erstellen
 * PDF- und ZIP-Dateien öffnen, erstellen und bearbeiten
 * Programme selbstständig installieren
-* OneDrive optimal einsetzen und Dokumente teilen
-* Mit anderen Personen an Dokumenten zusammenarbeiten
+* OneDrive zur Sicherung ihrer Dateien einsetzen
+* Dateitypen erkennen und mit dem passenden Programm öffnen
+* Fotos vom Smartphone auf den PC übertragen, ordnen und verkleinern
 * KI-Assistenten (z. B. Microsoft Copilot) im Alltag sinnvoll und datenschutzbewusst nutzen
 
 === Voraussetzungen
@@ -45,7 +46,7 @@ Nach dem Kurs können die Teilnehmenden:
 | 09:00–12:00
 
 | *Tag 2*
-| Programme installieren, OneDrive, Dokumente teilen und gemeinsam bearbeiten, KI sicher nutzen
+| Programme installieren, OneDrive, Dateitypen und Fotos vom Smartphone, KI sicher nutzen
 | 09:00–12:00
 |===
 
@@ -86,12 +87,12 @@ Arbeiten Sie die Module *in der angegebenen Reihenfolge* durch – einige Übung
 | Internetverbindung, Microsoft-Konto
 
 | 5 – OneDrive
-| ca. 40 Min.
-| Microsoft-Konto, Ergebnis aus Modul 3
+| ca. 25 Min. (+ 30 Min. Zusatzaufgabe «Dokumente teilen»)
+| Microsoft-Konto, Ergebnisse aus Modul 1 und 3
 
-| 6 – Dokumente teilen
-| ca. 40 Min.
-| Ergebnisse aus Modul 1 und 5
+| 6 – Dateitypen und Fotos vom Smartphone
+| ca. 50 Min.
+| Smartphone mit USB-Kabel oder OneDrive-App, Ordner aus Modul 1 und 3
 
 | 7 – KI sicher nutzen
 | ca. 40 Min.
@@ -280,7 +281,7 @@ include::uebung-modul-3.adoc[leveloffset=+3]
 
 <<<
 
-== Tag 2 – Programme, OneDrive, Zusammenarbeit und KI
+== Tag 2 – Programme, OneDrive, Fotos und KI
 
 === Begrüssung und Rückblick (09:00–09:10)
 
@@ -321,7 +322,7 @@ include::uebung-modul-4.adoc[leveloffset=+3]
 
 <<<
 
-=== Modul 5: OneDrive optimal einsetzen (09:50–10:30)
+=== Modul 5: OneDrive optimal einsetzen (09:50–10:15)
 
 ==== Theorie: OneDrive
 
@@ -333,19 +334,18 @@ include::uebung-modul-4.adoc[leveloffset=+3]
 
 * Automatische Sicherung wichtiger Ordner (Dokumente, Bilder, Desktop)
 * Zugriff von überall (auch auf dem Smartphone)
-* Einfaches Teilen mit anderen Personen
+* Einfaches Teilen mit anderen Personen (siehe Zusatzaufgabe)
 ====
 
-==== Praxis: OneDrive einrichten und nutzen
+==== Praxis: OneDrive nutzen
 
 . OneDrive-Status prüfen (Symbol in der Taskleiste)
-. Ordner «Dokumente» in OneDrive öffnen
 . Datei in OneDrive speichern
 . OneDrive im Browser öffnen (onedrive.live.com)
 
 [NOTE]
 ====
-*Zeitbedarf zu Hause:* ca. 40 Minuten +
+*Zeitbedarf zu Hause:* ca. 25 Minuten, Zusatzaufgabe ca. 30 Minuten +
 *Übungsblatt einzeln:* link:uebung-modul-5.html[Übung Modul 5 öffnen]
 ====
 
@@ -353,38 +353,68 @@ include::uebung-modul-5.adoc[leveloffset=+3]
 
 ---
 
-=== Pause (10:30–10:45)
+=== Pause (10:15–10:30)
 
 <<<
 
-=== Modul 6: Dokumente teilen und gemeinsam bearbeiten (10:45–11:20)
+=== Modul 6: Dateitypen und Fotos vom Smartphone (10:30–11:20)
 
-==== Theorie: Dokumente teilen
+==== Theorie: Dateitypen und passende Programme
 
-Mit OneDrive können Dokumente einfach mit anderen geteilt werden – ohne E-Mail-Anhang.
+Die *Endung* hinter dem Punkt im Dateinamen verrät den Dateityp – und damit, welches Programm die Datei öffnet.
+Windows blendet die Endungen standardmässig aus; im Datei-Explorer unter *«Anzeigen»* → *«Einblenden»* → *«Dateinamenerweiterungen»* werden sie sichtbar.
+
+[cols="1,2,2", options="header"]
+|===
+| Endung | Dateityp | Programm (Beispiel)
+
+| `.docx` | Textdokument | Word
+| `.xlsx` | Tabelle | Excel
+| `.pdf` | Unveränderbares Dokument | Microsoft Edge, Adobe Reader
+| `.txt` | Reiner Text | Editor
+| `.jpg`, `.png` | Foto, Bild | Fotos-App
+| `.heic` | Foto vom iPhone | Fotos-App (mit «HEIF-Bilderweiterungen»)
+| `.mp4` | Video | Medienwiedergabe, Fotos-App
+| `.mp3` | Musik, Tonaufnahme | Medienwiedergabe
+| `.zip` | Komprimiertes Archiv | Datei-Explorer
+|===
 
 [TIP]
 ====
-*Freigabe-Optionen:*
-
-* «Kann bearbeiten» – andere können Änderungen vornehmen
-* «Kann anzeigen» – andere sehen das Dokument, können es aber nicht ändern
-* Link kopieren und per E-Mail oder WhatsApp verschicken
+* *Doppelklick* öffnet die Datei mit der *Standard-App*.
+* *Rechtsklick → «Öffnen mit»* wählt einmalig ein anderes Programm.
+* *Einstellungen → Apps → Standard-Apps* legt fest, welches Programm immer verwendet wird.
 ====
 
-==== Theorie: Gemeinsam bearbeiten
+==== Theorie: Fotos vom Smartphone
 
-Mit *Microsoft 365* (Word Online, Excel Online) können mehrere Personen gleichzeitig am selben Dokument arbeiten.
+Fotos auf dem Smartphone sind nicht gesichert: Geht das Gerät verloren, sind die Bilder weg.
+Übertragen Sie Ihre Fotos deshalb regelmässig auf den PC.
 
-==== Praxis: Teilen und zusammenarbeiten
+[TIP]
+====
+*Zwei Wege auf den PC:*
 
-. Dokument in OneDrive freigeben (Rechtsklick → «Teilen»)
-. Freigabe-Link erstellen und per E-Mail versenden
-. Dokument gemeinsam im Browser bearbeiten (Word Online)
+* *USB-Kabel + Fotos-App:* Smartphone anschliessen, entsperren, in der Fotos-App auf «Importieren» klicken
+* *OneDrive-App mit Kamera-Upload:* Fotos landen automatisch in OneDrive → Bilder → Eigene Aufnahmen
+
+*Danach:*
+
+* In Ordnern ablegen, z. B. `Bilder\Smartphone\2026-11_Geburtstag`
+* Sprechend umbenennen: `2026-11-28_Geburtstag_Torte.jpg` statt `IMG_20261128_143512.jpg`
+* Für E-Mails verkleinern: Fotos-App → «…» → «Bildgrösse ändern» (als Kopie speichern)
+====
+
+==== Praxis: Dateitypen und Fotos
+
+. Dateiendungen im Datei-Explorer einblenden
+. Dateitypen und ihre Programme erkennen, «Öffnen mit» ausprobieren
+. Fotos vom Smartphone importieren (USB-Kabel oder OneDrive)
+. Fotos umbenennen und ein Foto für die E-Mail verkleinern
 
 [NOTE]
 ====
-*Zeitbedarf zu Hause:* ca. 40 Minuten +
+*Zeitbedarf zu Hause:* ca. 50 Minuten +
 *Übungsblatt einzeln:* link:uebung-modul-6.html[Übung Modul 6 öffnen]
 ====
 
@@ -477,6 +507,7 @@ include::uebung-modul-7.adoc[leveloffset=+3]
 | kbd:[Ctrl+Z] | Letzten Schritt rückgängig machen
 | kbd:[Win+Shift+S] | Screenshot eines Ausschnitts (Snipping Tool)
 | kbd:[Win+Print] | Ganzen Bildschirm als Datei speichern
+| kbd:[Win+I] | Einstellungen öffnen
 | kbd:[Alt+Tab] | Zwischen Fenstern wechseln
 | kbd:[Ctrl+P] | Drucken (auch «Microsoft Print to PDF»)
 | kbd:[Ctrl+T] | Neuen Browser-Tab öffnen

@@ -98,4 +98,4 @@ Das haben Sie geschafft, wenn:
 * [ ] Im Ordner *Claras Ferien 2026* drei Unterordner vorhanden sind (`Strand`, `Berge`, `Sonstiges`)
 * [ ] Jeder Unterordner genau die richtigen Fotos enthält
 * [ ] Das Foto im Sonstiges-Ordner den neuen Namen `Markt_Luzern.jpg` trägt
-* [ ] Die Datei `Packliste-Familie.docx` noch im entpackten Ordner liegt (wird in Modul 6 verwendet)
+* [ ] Die Datei `Packliste-Familie.docx` noch im entpackten Ordner liegt (wird in der Zusatzaufgabe von Modul 5 verwendet)

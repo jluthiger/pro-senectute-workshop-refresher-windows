@@ -40,11 +40,11 @@ Workshop spans 2 days (3 hours each, 09:00–12:00) and covers:
 
 ### Day 2
 
-#### Focus on "Programs, OneDrive, Collaboration and AI"
+#### Focus on "Programs, OneDrive, Photos and AI"
 
 - Programme installieren (Microsoft Store, safe downloads, uninstall)
-- OneDrive einrichten und nutzen (cloud storage, automatic backup)
-- Dokumente teilen und gemeinsam bearbeiten (sharing links, Word Online co-editing)
+- OneDrive (short: status, save file, check in browser); optional homework in Modul 5: Dokumente teilen und gemeinsam bearbeiten (sharing links, Word Online co-editing)
+- Dateitypen und Fotos vom Smartphone (file extensions, default apps, "Öffnen mit"; import photos via USB/Fotos-App or OneDrive camera upload, HEIC, rename, resize for email)
 - KI sicher nutzen (Copilot as example, no personal data, placeholders, privacy settings, fact-checking)
 
 ## Kursprogramm as Self-Study and Print Document
