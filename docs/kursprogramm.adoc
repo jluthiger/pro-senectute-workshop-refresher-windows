@@ -393,10 +393,11 @@ Fotos auf dem Smartphone sind nicht gesichert: Geht das Gerät verloren, sind di
 
 [TIP]
 ====
-*Zwei Wege auf den PC:*
+*Drei Wege auf den PC:*
 
 * *USB-Kabel + Fotos-App:* Smartphone anschliessen, entsperren, in der Fotos-App auf «Importieren» klicken
-* *OneDrive-App mit Kamera-Upload:* Fotos landen automatisch in OneDrive → Bilder → Eigene Aufnahmen
+* *OneDrive-App mit Kamera-Upload:* Fotos landen automatisch in OneDrive → Bilder → Eigene Aufnahmen (Samsung: direkt in der Galerie-App «Mit OneDrive synchronisieren»)
+* *Smartphone-Link (nur Android):* Neueste Fotos drahtlos anzeigen und auf den PC ziehen – keine Sicherung (Samsung: «Link zu Windows» ist vorinstalliert)
 
 *Danach:*
 
@@ -409,7 +410,7 @@ Fotos auf dem Smartphone sind nicht gesichert: Geht das Gerät verloren, sind di
 
 . Dateiendungen im Datei-Explorer einblenden
 . Dateitypen und ihre Programme erkennen, «Öffnen mit» ausprobieren
-. Fotos vom Smartphone importieren (USB-Kabel oder OneDrive)
+. Fotos vom Smartphone importieren (USB-Kabel, OneDrive oder Smartphone-Link)
 . Fotos umbenennen und ein Foto für die E-Mail verkleinern
 
 [NOTE]

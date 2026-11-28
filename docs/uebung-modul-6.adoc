@@ -74,7 +74,7 @@ Die Standard-App bestimmt, was beim Doppelklick *immer* passiert.
 
 === Aufgabe 4: Fotos vom Smartphone übertragen
 
-Wählen Sie *eine* der beiden Varianten.
+Wählen Sie *eine* der drei Varianten.
 
 ==== Variante A: Mit USB-Kabel und Fotos-App
 
@@ -94,6 +94,27 @@ Wählen Sie *eine* der beiden Varianten.
 . Warten Sie, bis die Fotos hochgeladen sind (WLAN verwenden!).
 . Öffnen Sie am Laptop den Datei-Explorer → *OneDrive* → *Bilder* → *Eigene Aufnahmen*.
 . Kopieren Sie 3–5 Fotos in einen neuen Ordner *Bilder* → `Smartphone` → `2026-11_Geburtstag`.
+
+[TIP]
+====
+*Samsung-Smartphone:* Sie brauchen die OneDrive-App nicht.
+Öffnen Sie die *Galerie*-App → *«Einstellungen»* → *«Mit OneDrive synchronisieren»* und melden Sie sich mit Ihrem Microsoft-Konto an.
+Die Bezeichnungen können je nach Modell leicht abweichen.
+====
+
+==== Variante C: Drahtlos mit Smartphone-Link (nur Android)
+
+. Öffnen Sie am Laptop die App *«Smartphone-Link»* (Startmenü).
+. Wählen Sie *«Android»* und folgen Sie den Anweisungen: Mit dem Smartphone wird ein QR-Code gescannt.
+. Auf dem Smartphone wird dazu die App *«Link zu Windows»* benötigt. Bei *Samsung* ist sie bereits vorinstalliert: Bildschirm von oben nach unten wischen → Kachel *«Link zu Windows»* antippen.
+. Klicken Sie in Smartphone-Link auf *«Fotos»* – Sie sehen die neuesten Fotos des Smartphones.
+. Ziehen Sie 3–5 Fotos mit der Maus in den Ordner *Bilder* → `Smartphone` → `2026-11_Geburtstag`.
+
+[NOTE]
+====
+Smartphone-Link *zeigt* nur die Fotos des Smartphones an – es ist *keine Sicherung*.
+Für eine automatische Sicherung aller Fotos verwenden Sie Variante B.
+====
 
 [TIP]
 ====
